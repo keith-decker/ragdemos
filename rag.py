@@ -73,16 +73,17 @@ We can now generate embeddings for every chunk and store them in a vector store.
 
 
 class LocalAPIEmbeddings(Embeddings):
-    def __init__(self, model="text-embedding-nomic-embed-text-v1.5", api_url="http://192.168.1.172:1234/v1/embeddings"):
+    def __init__(
+        self,
+        model="text-embedding-nomic-embed-text-v1.5",
+        api_url="http://192.168.1.172:1234/v1/embeddings",
+    ):
         self.model = model
         self.api_url = api_url
 
     def embed_documents(self, texts):
         headers = {"Content-Type": "application/json"}
-        data = {
-            "model": self.model,
-            "input": texts
-        }
+        data = {"model": self.model, "input": texts}
         response = requests.post(self.api_url, headers=headers, json=data)
         response.raise_for_status()
         result = response.json()
@@ -201,9 +202,9 @@ Finally, we can use the chain to ask questions that will be answered using the P
 """
 
 questions = [
-    "What lesson does the story of \"Hansel and Gretel\" teach about resourcefulness?",
+    'What lesson does the story of "Hansel and Gretel" teach about resourcefulness?',
     "Which tale features a character who can spin straw into gold?",
-    "In \"The Twelve Dancing Princesses,\" how do the princesses manage to escape each night?"
+    'In "The Twelve Dancing Princesses," how do the princesses manage to escape each night?',
 ]
 
 for question in questions:
