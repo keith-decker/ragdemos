@@ -1,0 +1,8 @@
+# Requirements for RAG application
+langchain>=0.1.0
+langchain-community>=0.0.13
+langchain-core>=0.1.10
+langchain-text-splitters>=0.0.1
+langchain-ollama>=0.0.1
+faiss-cpu>=1.7.4
+pypdf>=3.17.0
