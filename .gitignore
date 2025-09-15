@@ -1,0 +1,88 @@
+# Python related
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.egg-info/
+.installed.cfg
+*.egg
+dist/
+build/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# VS Code specific
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Dev container specific
+.devcontainer/.env
+.devcontainer/library-scripts/
+.devcontainer/.bashrc.d/
+.devcontainer/.oh-my-zsh/
+
+# Local development
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Distribution / packaging
+.Python
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+nosetests.xml
+coverage.xml
+*.cover
+
+# Translations
+*.mo
+*.pot
+
+# Application specific
+.DS_Store
+*.pdf  # Uncomment if you don't want to include PDFs
+*.pkl
+*.h5
+*.model
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Temporary and binary files
+*~
+.*.swp
+.*.swo
+*.tmp
