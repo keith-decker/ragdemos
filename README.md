@@ -1,4 +1,7 @@
 
+
+**Note:** `rag.py` is adapted from Underfitted's demo posted here: https://github.com/svpino/gentle-intro-to-rag/blob/main/rag.ipynb
+
 # RAG (Retrieval-Augmented Generation) Demo
 
 This project demonstrates a simple RAG application that answers questions based on content from a plain text file ("grimmstales.txt") using a local embedding API and the Llama 3.1 model.
